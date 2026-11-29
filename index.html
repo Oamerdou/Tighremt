@@ -102,7 +102,7 @@
         </div>
         <div class="video-layout">
           <div class="video-main reveal"><div class="video-player" id="player"><div class="video-empty"><span class="play-symbol">▶</span><p>Video highlights</p><small>Add YouTube video IDs in <code>data.js</code> to activate the player.</small></div></div></div>
-          <div class="video-list-wrap"><p class="list-label">SELECT A VIDEO <span>↘</span></p><div class="video-list" id="thumbs"></div><a class="under-link" id="ytLink" href="#" target="_blank" rel="noopener" hidden>Open on YouTube <span>↗</span></a></div>
+          <div class="video-list-wrap"><p class="list-label">SELECT A VIDEO <span>↘</span></p><div class="video-list" id="thumbs"></div></div>
         </div>
         <a class="button button-outline" href="https://www.youtube.com/@tighremtoffciel6692/videos" target="_blank" rel="noopener">Visit our YouTube channel <span>↗</span></a>
       </div>
@@ -128,7 +128,7 @@
           <div><p class="eyebrow eyebrow-dark">A visual journal</p><h2>Moments<br><em>in the making.</em></h2></div>
           <p class="section-aside">A glimpse into the people, places and moments behind the music.</p>
         </div>
-        <div class="gallery-grid" id="masonry"></div>
+        <div class="gallery-grid" id="masonry"><p class="gallery-empty">Add photographs to the GALLERY array in <code>data.js</code> to build this visual journal.</p></div>
       </div>
     </section>
 
@@ -152,16 +152,13 @@
           </div>
         </div>
         <div class="contact-form-wrap reveal">
-          <form id="form" action="https://api.web3forms.com/submit" method="POST">
-            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
-            <input type="hidden" name="from_name" value="Groupe Tighremt Website">
-            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
+          <form id="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
             <div class="form-row"><label>Your name<input name="name" autocomplete="name" placeholder="Full name" required></label><label>Email address<input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label></div>
             <label>Organization <span class="optional">(optional)</span><input name="organization" autocomplete="organization" placeholder="Company or organization"></label>
             <label>What is this about?<input name="subject" placeholder="Booking, collaboration..." required></label>
             <label>Your message<textarea name="message" rows="4" placeholder="Tell us a little about your project..." required></textarea></label>
             <button class="button button-primary form-submit" type="submit">Send your message <span>↗</span></button>
-            <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+            <p class="form-note" id="formNote">The contact form needs to be connected to Formspree or another form service before messages can be delivered.</p>
           </form>
         </div>
       </div>
